@@ -3,7 +3,7 @@
 
 ---
 
-## Sistema pessoal feito para consultar roupas das minhas marcas favoritas, conseguindo ter uma agilidade maior na hora de saber se as peças da marca estao disponiveis ou em promoções.
+## Sistema pessoal feito para consultar roupas das minhas marcas favoritas, conseguindo ter uma agilidade maior na hora de saber se as peças das marcas estao disponiveis ou em promoções.
 
 # 🔌Como fazer funcionar na sua máquina:
 
